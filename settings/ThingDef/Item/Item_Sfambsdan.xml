@@ -1,0 +1,86 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_Jbofan1" Parent="SimpleFoodBase">
+	<TexPath>res/Sprs/object/object_food003</TexPath>		
+	<ThingName>神仙饭</ThingName>
+	<Desc>[color=#FFA500]美味绝伦不开心就干饭，吃完给小人加各种心情词条，还能治疗各种伤势。</Desc>
+	<Tags>
+		<Tag Name="Food" Level="14"/>
+		<Tag Name="DiscipleFood" Level="14"/>
+		<Tag Name="BowlFood" Level="1"/>
+		<Tag Name="Tame" Level="25"/>
+		<Tag Name="TameMeat" Level="1"/>
+		<Tag Name="TameVeg" Level="1"/>
+	</Tags>
+	<Rate>12</Rate>
+	<MaxStack>9999</MaxStack>
+	<Beauty>99</Beauty>
+	<Item>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>100</Nutrition>
+			<Water>100</Water>
+			<FunAddion>100</FunAddion>
+			<Moods>
+				<li>Eat9</li>
+				<li>BeautyExpect6</li>
+				<li>BedroomFengShuiExpect5</li>
+				<li>BedroomExpect7</li>
+				<li>BaseExpect3</li>
+				<li>ClothesExpect3</li>
+				<li>Dan_Happiness</li>
+				<li>Sleep8</li>
+				<li>SocialContact9</li>
+				<li>Work</li>
+				<li>SocialContact6</li>
+				<li>SocialContact10</li>
+				<li>FoundOrganization3</li>
+				<li>Mood_BasePracticeAchievements2</li>
+				<li>NiceThing1_1</li>
+				<li>NiceThing2_1</li>
+				<li>FrameOfMind6</li>
+				<li>PracticeElement1</li>
+				<li>FengShui1</li>
+				<li>Tool_PerfectWorld</li>
+				<li>Mood_Tool_LunHui_QiYuan</li>
+				<li>Mood_GreenBrothel</li>
+				<li>Entertainment6</li>
+			</Moods>
+		</Food>
+		<Elixir>
+				<RecoveryLable>
+					<li>Dfood</li>
+					<li>None</li>
+					<li>OldScar</li>
+					<li>Jin</li>
+					<li>Mu</li>
+					<li>Shui</li>
+					<li>Huo</li>
+					<li>Tu</li>
+					<li>Ling</li>
+					<li>Soul</li>
+				</RecoveryLable>
+				<RecoveryValue>9999999</RecoveryValue>
+				<RecoveryDuration>0.2</RecoveryDuration>
+			</Elixir>
+		<BeMaterial>
+			<RateWhenBeMain>6</RateWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<Condition>
+					<Skills>
+						<!--<Skill name = "sss" level="1"/>-->
+					</Skills>
+					<Researchs>
+						<!--<Research name = "sss" level="1"/>-->
+					</Researchs>
+			</Condition>
+			<CostItems>
+					<Item name = "Item_LingStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	</ThingDef>
+</List></ThingDefs>
